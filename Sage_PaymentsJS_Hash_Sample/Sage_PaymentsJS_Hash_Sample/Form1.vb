@@ -7,7 +7,7 @@ Public Class Form1
     Private Sub btnProcess_Click(sender As Object, e As EventArgs) Handles btnProcess.Click
 
         'TH - Gather Developer Key (Client Secret) and JSON Response
-        Dim sageDeveloperKey As String = "EzHUFdK3Egr4MI3x"
+        Dim sageDeveloperKey As String = "[Client Secret]"
         Dim jsonResponse As String = ""
         jsonResponse = txtJSONresp.Text
 
